@@ -11,7 +11,8 @@ book.price = 55;
 
 
 function bookCard(b) {
-  return `<div style="border:2px solid #333;border-radius:10px;padding:10px 14px;width:200px;background:#fff;font-family:Arial,sans-serif">
+  return `<div style="border:2px solid #333;border-radius:10px;padding
+  :10px 14px;width:200px;background:#fff;font-family:Arial,sans-serif">
     📘 <b>${b.title}</b><br>
     ${b.author}<br>
     ${b.pages} עמודים<br>
@@ -24,7 +25,7 @@ function createBook(title, author, pages, price = 50) {
   return { title, author, pages, price };
 }
 
-const book2 = createBook(" ", " ", 240);
+const book2 = createBook("היא תשוב לנגן ", " רותי טננולד", 100);
 
 function renderBooks() {
   document.body.innerHTML = `
